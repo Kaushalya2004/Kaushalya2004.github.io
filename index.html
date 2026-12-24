@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Vihanga Kaushalya, UI/UX Designer and BICT (Hons.) undergraduate at the University of Vavuniya.">
+  <title>Vihanga Kaushalya | UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- Site-wide animated background -->
+  <div class="backdrop" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <nav class="container nav-inner" aria-label="Main">
+      <a href="#home" class="logo">Vihanga Kaushalya<span>.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to light mode">☀️</button>
+        <button type="button" class="icon-btn menu-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ========== HERO (updated) ========== -->
+    <section id="home" class="hero">
+      <div class="container home-grid">
+        <div class="hero-text">
+          <p class="eyebrow">UI/UX Designer &amp; BICT (Hons.) Undergraduate<span>Faculty of Technological Studies, University of Vavuniya</span></p>
+          <h1>I Design Clear Interfaces and Bring <span class="highlight">Ideas to Life.</span></h1>
+          <p class="lead">Clean user flows, interactive visual software and hardware/IoT prototypes.</p>
+
+          <!-- Buttons -->
+          <div class="actions">
+            <a href="#projects" class="btn btn-primary btn-amber">View Case Studies <span aria-hidden="true">→</span></a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+            <!-- CV: when assets/cv.pdf is ready, delete this line and the closing line two below
+            <a href="assets/cv.pdf" class="btn btn-outline" download="Vihanga-Kaushalya-CV.pdf">Download CV</a>
+            -->
+          </div>
+
+          <!-- Social icons and availability -->
+          <div class="hero-meta">
+            <ul class="socials">
+              <li><a href="https://github.com/kaushalya2004" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.200s-1.1-.3-3.5 1.300a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.100a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.500c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              </a></li>
+              <li><a href="https://linkedin.com/in/kaushalya2004" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg>
+              </a></li>
+              <li><a href="mailto:kaushalyavihanga2004@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 7l9 6 9-6"/></svg>
+              </a></li>
+            </ul>
+            <p class="available"><i aria-hidden="true"></i>Available for projects</p>
+          </div>
+        </div>
+
+        <!-- Photo card -->
+        <figure class="hero-photo-card">
+          <div class="media portrait"><span aria-hidden="true">VK</span><img src="images/photo.jpg" alt="Portrait of Vihanga Kaushalya"></div>
+          <figcaption>
+            <p class="flow"><b>Design</b> → <em>Prototype</em> → <b>Build</b></p>
+            <p class="role">UI/UX · Creative Coding</p>
+            <code>user.flow = "clean";</code>
+          </figcaption>
+        </figure>
+      </div>
+
+      <a href="#about" class="scroll-hint">Scroll to explore <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <!-- ========== ABOUT (updated) ========== -->
+    <section id="about" class="section container">
+      <h2 class="about-title">About Me</h2>
+      <div class="about-layout">
+
+        <!-- Left: text card -->
+        <div class="card about-card about-card-left">
+          <p>I'm Vihanga Kaushalya, a BICT (Hons.) undergraduate at the Faculty of Technological Studies, University of Vavuniya. As a tech enthusiast with a strong passion for creative design, I specialize in UI/UX design—combining technical foundations with visual craft to create user-friendly, visually appealing digital experiences.</p>
+          <p>My workflow bridges technical knowledge with user-centric design trends, from wireframing intuitive user flows to building interactive visual software and prototyping hardware/IoT ideas.</p>
+          <p>Outside of design and engineering, I am an active badminton player—a sport that strengthens my discipline, teamwork, responsible leadership, and positive, problem-solving mindset.</p>
+
+          <ul class="about-badges">
+            <li class="amber">BICT (Hons.) • UoV</li>
+            <li class="cyan">UI/UX &amp; Design Systems</li>
+            <li class="indigo">Creative Tech &amp; IoT</li>
+            <li class="emerald">Badminton • Team Player</li>
+          </ul>
+
+          <code class="stack">Core Stack: Figma • Processing • HTML/CSS/JS • C/C++ • Java • AutoCAD</code>
+          <a href="#projects" class="about-link">Explore my work &amp; case studies →</a>
+        </div>
+
+        <!-- Right: Brewly mockup card -->
+        <figure class="card about-card about-card-right">
+          <div class="showcase">
+            <img src="images/brewly/menu.webp" alt="Brewly menu screen" loading="lazy">
+            <img src="images/brewly/welcome.webp" alt="Brewly welcome screen" loading="lazy">
+            <img src="images/brewly/tracking.webp" alt="Brewly order tracking screen" loading="lazy">
+          </div>
+          <figcaption><span aria-hidden="true">●</span> Featured: Brewly — Coffee ordering mobile flow &amp; design system</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ========== SKILLS (updated) ========== -->
+    <section id="skills" class="section container">
+      <!-- Icon set used by the pills -->
+      <svg class="sprite" aria-hidden="true">
+        <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1L19 8l-3-3L5 16z"/></symbol>
+        <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 10h16M10 10v10"/></symbol>
+        <symbol id="i-flow" viewBox="0 0 24 24"><path d="M4 5h6v5H4zM14 14h6v5h-6zM7 10v6h7"/></symbol>
+        <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></symbol>
+        <symbol id="i-screen" viewBox="0 0 24 24"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></symbol>
+        <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></symbol>
+        <symbol id="i-chip" viewBox="0 0 24 24"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></symbol>
+        <symbol id="i-git" viewBox="0 0 24 24"><path d="M7 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM7 16a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM7 8v8M17 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM17 11c0 4-10 2-10 5"/></symbol>
+        <symbol id="i-team" viewBox="0 0 24 24"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21a7 7 0 0 1 14 0M17 4a4 4 0 0 1 0 7M18 14a7 7 0 0 1 4 7"/></symbol>
+      </svg>
+
+      <div class="skills-head">
+        <div>
+          <h2 class="skills-title">Skills</h2>
+          <p>Tools, languages, and methodologies I use to bring ideas into working software.</p>
+        </div>
+        <div class="skill-filters" role="group" aria-label="Filter skills">
+          <button type="button" class="skill-filter" data-skill="all" aria-pressed="true">All</button>
+          <button type="button" class="skill-filter" data-skill="design" aria-pressed="false">Design</button>
+          <button type="button" class="skill-filter" data-skill="development" aria-pressed="false">Development</button>
+          <button type="button" class="skill-filter" data-skill="hardware" aria-pressed="false">Hardware &amp; IoT</button>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <article class="card skill-card amber" data-groups="design">
+          <header><h3>UI/UX &amp; Design Systems</h3><span class="count">06 Skills</span></header>
+          <p class="desc">User flows, wireframes, and interface architecture</p>
+          <ul class="pills">
+            <li><svg aria-hidden="true"><use href="#i-pen"/></svg>UI/UX</li>
+            <li><svg aria-hidden="true"><use href="#i-grid"/></svg>Wireframing</li>
+            <li><svg aria-hidden="true"><use href="#i-screen"/></svg>Prototyping</li>
+            <li><svg aria-hidden="true"><use href="#i-flow"/></svg>User Flows</li>
+            <li><svg aria-hidden="true"><use href="#i-cube"/></svg>Design Systems</li>
+            <li><svg aria-hidden="true"><use href="#i-pen"/></svg>Figma</li>
+          </ul>
+          <p class="foot">Figma • User Research • Interactive Prototypes</p>
+        </article>
+        <article class="card skill-card cyan" data-groups="development">
+          <header><h3>Frontend Web</h3><span class="count">04 Skills</span></header>
+          <p class="desc">Responsive layouts, clean styling, and interactivity</p>
+          <ul class="pills">
+            <li><svg aria-hidden="true"><use href="#i-code"/></svg>HTML5</li>
+            <li><svg aria-hidden="true"><use href="#i-grid"/></svg>CSS3</li>
+            <li><svg aria-hidden="true"><use href="#i-code"/></svg>JavaScript</li>
+            <li><svg aria-hidden="true"><use href="#i-screen"/></svg>Responsive Design</li>
+          </ul>
+          <p class="foot">Modern Web • Flexbox/CSS Grid • DOM Manipulation</p>
+        </article>
+        <article class="card skill-card violet" data-groups="development hardware">
+          <header><h3>Programming &amp; Creative Tech</h3><span class="count">07 Skills</span></header>
+          <p class="desc">Object-oriented logic, algorithms, and visual coding</p>
+          <ul class="pills">
+            <li><svg aria-hidden="true"><use href="#i-code"/></svg>C</li>
+            <li><svg aria-hidden="true"><use href="#i-code"/></svg>C++</li>
+            <li><svg aria-hidden="true"><use href="#i-code"/></svg>Java</li>
+            <li><svg aria-hidden="true"><use href="#i-code"/></svg>C#</li>
+            <li><svg aria-hidden="true"><use href="#i-screen"/></svg>Processing</li>
+            <li><svg aria-hidden="true"><use href="#i-cube"/></svg>AutoCAD</li>
+            <li><svg aria-hidden="true"><use href="#i-grid"/></svg>Power Apps</li>
+          </ul>
+          <p class="foot">Creative Coding • OOP Logic • Hardware Interfacing</p>
+        </article>
+        <article class="card skill-card emerald" data-groups="development hardware">
+          <header><h3>Methodologies &amp; Tools</h3><span class="count">05 Skills</span></header>
+          <p class="desc">Workflow efficiency, hardware interfaces, and collaboration</p>
+          <ul class="pills">
+            <li><svg aria-hidden="true"><use href="#i-git"/></svg>Git / GitHub</li>
+            <li><svg aria-hidden="true"><use href="#i-code"/></svg>VS Code</li>
+            <li><svg aria-hidden="true"><use href="#i-chip"/></svg>Hardware / IoT</li>
+            <li><svg aria-hidden="true"><use href="#i-chip"/></svg>Arduino</li>
+            <li><svg aria-hidden="true"><use href="#i-team"/></svg>Teamwork</li>
+          </ul>
+          <p class="foot">Version Control • IoT Prototyping • Documentation</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS (updated; cards come from js/main.js) ========== -->
+    <section id="projects" class="section container">
+      <h2 class="projects-title">Projects</h2>
+      <p class="projects-sub">Selected works bridging UI/UX design, interactive creative coding, and physical prototypes.</p>
+
+      <div class="projects-bar">
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true">All · 3</button>
+          <button type="button" class="filter" data-filter="uiux" aria-pressed="false">UI/UX · 1</button>
+          <button type="button" class="filter" data-filter="creative" aria-pressed="false">Creative Coding · 1</button>
+          <button type="button" class="filter" data-filter="hardware" aria-pressed="false">Hardware / IoT · 1</button>
+        </div>
+        <p class="labs"><i aria-hidden="true"></i>Active Labs · 3 Builds</p>
+      </div>
+
+      <div class="grid" id="project-grid"></div>
+      <p class="projects-note"><span aria-hidden="true">●</span> Interested in technical details? Read full case studies above or view my open repositories.</p>
+    </section>
+
+    <!-- ========== CERTIFICATES (cards come from js/main.js) ========== -->
+    <section id="certificates" class="section container">
+      <h2>Certificates &amp; Awards</h2>
+
+      <!-- Filters and the grouping toggle -->
+      <div class="cert-bar">
+        <div class="cert-filters" role="group" aria-label="Filter certificates">
+          <button type="button" class="cert-filter" data-cert="all" aria-pressed="true">All (12)</button>
+          <button type="button" class="cert-filter" data-cert="design" aria-pressed="false">UI/UX &amp; Design</button>
+          <button type="button" class="cert-filter" data-cert="coding" aria-pressed="false">Coding &amp; AI</button>
+          <button type="button" class="cert-filter" data-cert="security" aria-pressed="false">Cybersecurity &amp; IT</button>
+          <button type="button" class="cert-filter" data-cert="workshop" aria-pressed="false">Workshops</button>
+        </div>
+        <button type="button" class="cert-toggle" id="cert-group" aria-pressed="true">Group by Issuer</button>
+      </div>
+      <div id="cert-grid"></div><!-- filled by js/main.js -->
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <!-- ========== CONTACT (updated) ========== -->
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="card contact-card">
+          <p class="uni-badge"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg>University of Vavuniya · BICT Undergraduate</p>
+          <h3>Have a project or an opportunity in mind? I'd love to hear from you.</h3>
+          <div class="contact-intro">
+            <p>Get in touch for questions, academic collaboration, or projects.</p>
+            <p>Always open to academic discussion, student collaborations, or connecting with fellow developers and designers.</p>
+          </div>
+          <div class="contact-item">
+            <span class="contact-ico"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg></span>
+            <div>
+              <span class="contact-label">Email</span>
+              <div class="email-row">
+                <span id="email-text">kaushalyavihanga2004@gmail.com</span>
+                <button type="button" class="copy-btn" id="copy-email"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H3V3h12v2"/></svg><span id="copy-label" aria-live="polite">Copy</span></button>
+              </div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-ico"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <div>
+              <span class="contact-label">Location</span>
+              <p>Vavuniya · Pampaimadu, Sri Lanka</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-ico"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.500 10v8M14.500 10v8M19 10v8M3 21h18"/></svg></span>
+            <div>
+              <span class="contact-label">Academic Affiliation</span>
+              <p>Faculty of Technological Studies · University of Vavuniya</p>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:kaushalyavihanga2004@gmail.com" class="btn btn-primary" id="email-link"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg>Email Me</a>
+            <a href="https://github.com/Kaushalya2004" class="btn" target="_blank" rel="noopener noreferrer"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.4 0C6.300 1.800 5.200 2.100 5.200 2.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 3.800 8.500c0 4.600 2.700 5.700 5.500 6-.6.6-.6 1.200-.5 2V21"/></svg>GitHub</a>
+            <a href="https://www.linkedin.com/in/kaushalya2004" class="btn" target="_blank" rel="noopener noreferrer"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.1M12 17v-7M12 13c0-4 5-4 5 0v4"/></svg>LinkedIn</a>
+          </div>
+        </div>
+
+        <form class="card contact-card form" id="contact-form" novalidate>
+          <label for="name">Name</label>
+          <div class="field"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><input id="name" placeholder="Your name" name="name" autocomplete="name" aria-describedby="name-error" required></div>
+          <small class="error" id="name-error"></small>
+          <label for="email">Email</label>
+          <div class="field"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg><input id="email" placeholder="yourname@example.com" name="email" type="email" autocomplete="email" aria-describedby="email-error" required></div>
+          <small class="error" id="email-error"></small>
+          <label for="message">Message</label>
+          <div class="field"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><textarea id="message" placeholder="Tell me about your project, ideas, or questions..." name="message" rows="4" aria-describedby="message-error" required></textarea></div>
+          <small class="error" id="message-error"></small>
+          <button type="submit" class="btn btn-primary"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>Send Message</button>
+          <p class="form-note">Usually replies within 24 hours</p>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER (updated) ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Vihanga Kaushalya. All rights reserved.</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#home">Home</a><span aria-hidden="true">·</span><a href="#about">About</a><span aria-hidden="true">·</span><a href="#projects">Projects</a><span aria-hidden="true">·</span><a href="#certificates">Certificates</a><span aria-hidden="true">·</span><a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-icons">
+        <a href="https://github.com/Kaushalya2004" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.4 0C6.300 1.800 5.200 2.100 5.200 2.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 3.800 8.500c0 4.600 2.700 5.700 5.500 6-.6.6-.6 1.200-.5 2V21"/></svg></a>
+        <a href="https://www.linkedin.com/in/kaushalya2004" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.1M12 17v-7M12 13c0-4 5-4 5 0v4"/></svg></a>
+        <a href="mailto:kaushalyavihanga2004@gmail.com" aria-label="Email"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="icon-btn to-top" id="to-top" aria-label="Back to top" hidden>↑</button>
+
+  <!-- ========== Shared modal: case studies and certificate preview ========== -->
+  <dialog class="modal" id="modal" aria-labelledby="modal-title">
+    <div class="modal-inner">
+      <header class="modal-head">
+        <div>
+          <h3 id="modal-title"></h3>
+          <p id="modal-subtitle" hidden></p>
+        </div>
+        <span class="status" id="modal-status" hidden></span>
+        <button type="button" class="icon-btn close" aria-label="Close">✕</button>
+      </header>
+      <div id="modal-body"></div>
+    </div>
+
+    <!-- Screen preview, shown inside the modal -->
+    <div class="lightbox" id="lightbox" role="group" aria-label="Screen preview" hidden>
+      <button type="button" class="icon-btn lightbox-close" aria-label="Close preview">✕</button>
+      <p id="lightbox-caption" aria-live="polite"></p>
+      <img id="lightbox-img" alt="">
+      <div class="lightbox-nav">
+        <button type="button" class="btn" id="lightbox-prev">← Prev</button>
+        <button type="button" class="btn" id="lightbox-next">Next →</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
