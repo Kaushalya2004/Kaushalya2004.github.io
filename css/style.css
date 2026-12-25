@@ -610,3 +610,25 @@ html { background: var(--bg); }
 
 /* Live prototype button: solid amber so it stands above the GitHub button */
 .modal .gh-glass.proto-link { background: #f59e0b; border-color: #f59e0b; color: #090c12; }
+
+/* ========== 24. BODIME CARD AND FOUR-CARD GRID ========== */
+.card-category { font-size: .72rem; font-weight: 700; color: var(--accent-text); }
+@media (min-width: 1200px) {
+  #projects { max-width: min(1360px, 100% - 2rem); }
+  #project-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 981px) and (max-width: 1199px) { #project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1200px) and (max-height: 680px) {
+  .projects-sub { margin-bottom: .4rem; }
+  .projects-bar { margin-bottom: .5rem; }
+  .project .thumb { height: 20svh; }
+  .project .item-body { padding: .6rem .9rem; gap: .3rem; }
+  .project .item-body p { line-height: 1.35; }
+  .project .item-body .impact { line-height: 1.35; }
+  .project-actions { padding-top: .3rem; }
+  .projects-note { margin-top: .4rem; }
+}
+
+/* Bodime gallery: one even #121622 frame behind each phone screen */
+.gallery.phone.framed .thumb { background: #121622; border: 1px solid rgb(255 255 255 / .08); padding: .4rem; }
+.gallery.phone.framed img { object-fit: contain; }

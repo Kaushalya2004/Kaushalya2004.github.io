@@ -29,6 +29,23 @@ const PROJECTS = [
     tools: ["User Flows", "Wireframing", "Prototyping", "Design System"]
   },
   {
+    title: "Bodime",
+    category: "uiux",
+    image: "images/bodime/cover.png",
+    shape: "phone",
+    // Bodime: seven separate screens, in the order a user meets them
+    gallery: shots("bodime", "png", [
+      ["Home", "Welcome"], ["CreateRoom", "Create Room"], ["RoomSettings", "Room Settings"],
+      ["HomeDashboard", "Dashboard"], ["AddExpense", "Add Expense"],
+      ["BalanceSettle", "Balance & Settle Up"], ["Activity", "Activity History"]
+    ]),
+    problem: "Shared boarding expenses among roommates often lead to missed tracking, awkward money reminders, and confusion when settling balances at the end of the month.",
+    solution: "Designed Bodime — a clean mobile expense-tracking and splitting experience tailored for students and boarding roommates. Features onboarding, shared room setup, instant expense logging, live balance calculations, history logs, and instant settle-up flows.",
+    result: "A comprehensive end-to-end mobile app UI/UX case study featuring user-centric boarding workflows, intuitive visual hierarchy, and an interactive Figma prototype.",
+    role: "UI/UX Designer · Solo Case Study",
+    tools: ["Figma", "Canva", "UI/UX Design", "Prototyping"]
+  },
+  {
     title: "Mind Blaster",
     category: "creative",
     tag: "Creative Coding",
@@ -220,6 +237,24 @@ const CASE_INFO = {
     ],
     highlightIcons: ["sliders", "card", "clock"]
   },
+  "Bodime": {
+    subtitle: "Boarding House Expense-Splitting & Tracking Mobile App — UI/UX Case Study",
+    status: "✓ Completed · UI/UX Concept",
+    prototype: "https://www.figma.com/proto/kaqvWt7hHyCrc9giPNHDar/Bodime?node-id=1-2&p=f&viewport=-1271%2C-70%2C0.59&t=tvheMtGPj3s3zLtB-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1",
+    glassRepo: true,
+    timeline: "Independent Project · UI/UX Sprint",
+    specsTitle: "System Features",
+    specs: ["Room Setup", "Expense Split", "Balances", "History Log"],
+    specChips: true, // rounded chips like Brewly, not a bordered grid
+    galleryClass: "framed", // #121622 frame behind each screen
+    highlights: [
+      ["Roommate Grouping", "Seamless setup for shared rooms and joint expense groups."],
+      ["Fair Split Calculations", "Instant equal or customized splitting for bills, rent, and groceries."],
+      ["Easy Settle-Up", "Clear net debt views and easy balance resolution indicators."],
+      ["Student-Centered UI", "High-contrast, clean boarding-life aesthetics and quick-add actions."]
+    ],
+    highlightIcons: ["people", "chart", "card", "phone"]
+  },
   "Mind Blaster": {
     subtitle: "Grid-Based Bomb-Avoidance Game — Case Study",
     status: "✓ Completed · Playable Game",
@@ -282,6 +317,12 @@ const ICONS = {
   "Arduino Uno": '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
   "Robotics & IoT": '<rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13v1M15 13v1M9 17h6M2 13v3M22 13v3"/>',
   battery: '<rect x="3" y="7" width="16" height="10" rx="2"/><path d="M22 11v2M7 11v2M11 11v2"/>',
+  "Canva": '<circle cx="12" cy="12" r="9"/><path d="M15 9.500a4 4 0 1 0 0 5"/>',
+  "UI/UX Design": '<path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5"/>',
+  "Interactive Prototype": '<path d="M8 5v14l11-7z"/>',
+  people: '<circle cx="9" cy="8" r="3.500"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6M16 5a3 3 0 0 1 0 6M18 14c2.500.500 4 2.500 4 6"/>',
+  chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  phone: '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
   arrow: '<path d="M7 17 17 7M8 7h9v9"/>',
   github: '<path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.160 19.490c.5.090.680-.220.680-.480v-1.690c-2.780.6-3.370-1.340-3.370-1.340-.450-1.160-1.110-1.470-1.110-1.470-.910-.620.070-.610.070-.610 1 .070 1.530 1.030 1.530 1.030.890 1.530 2.340 1.090 2.910.830.090-.650.350-1.090.630-1.340-2.220-.250-4.550-1.110-4.550-4.940 0-1.090.390-1.980 1.030-2.680-.1-.250-.450-1.270.1-2.650 0 0 .840-.270 2.750 1.020a9.580 9.580 0 0 1 5 0c1.910-1.290 2.750-1.020 2.750-1.020.550 1.380.2 2.400.1 2.650.640.7 1.030 1.590 1.030 2.680 0 3.840-2.340 4.680-4.570 4.930.360.310.680.920.680 1.850V21c0 .270.180.580.690.480A10 10 0 0 0 12 2z"/>'
 };
@@ -350,8 +391,8 @@ function caseStudy(p) {
   }
   if (info.specs) {
     const specs = chipList(info.specs);
-    specs.className = "specs";
-    meta.append(block("Engine Specifications", specs));
+    specs.className = info.specChips ? "chips" : "specs";
+    meta.append(block(info.specsTitle || "Engine Specifications", specs));
   }
   if (info.dots) {
     const list = el("ul", "dot-list");
@@ -385,7 +426,7 @@ function caseStudy(p) {
   // Gallery: phone screens get numbered steps
   const screens = p.shape === "phone";
   const count = String(p.gallery.length).padStart(2, "0");
-  const gallery = el("div", `gallery ${p.shape}${screens ? " steps" : ""}`);
+  const gallery = el("div", `gallery ${p.shape}${screens ? " steps" : ""} ${info.galleryClass || ""}`);
   gallery.append(...p.gallery.map(([src, caption], i) => {
     const button = el("button", "shot");
     button.type = "button";
@@ -398,10 +439,10 @@ function caseStudy(p) {
 
   const section = el("section", "case-gallery");
   section.append(
-    el("h4", "", screens ? "Interactive Screen Gallery" : "Project Gallery"),
-    el("p", "", screens
+    el("h4", "", info.galleryTitle || (screens ? "Interactive Screen Gallery" : "Project Gallery")),
+    el("p", "", info.galleryNote || (screens
       ? `${p.gallery.length} Key screens mapping the end-to-end user journey (01 — ${count})`
-      : "Select a picture to view it larger."),
+      : "Select a picture to view it larger.")),
     gallery
   );
 
@@ -472,6 +513,7 @@ function card({ title, tag, summary, thumb, action, onOpen }) {
 // SWAP: paste the exact repository links. No "repo" line = no GitHub button.
 const CARD_INFO = {
   "Brewly": {
+    category: "UI/UX Design · Mobile App",
     repo: "https://github.com/Kaushalya2004/Brewly",
     badges: ["01 · Case Study", "UI/UX Design", "✓ Completed · Prototype Live"],
     pill: "Interactive Flow · 10 Screens",
@@ -479,17 +521,28 @@ const CARD_INFO = {
     chips: ["Figma", "UI Flows", "Design System", "Mobile"],
     impact: "8+ user flows, comprehensive components & interactive micro-interactions."
   },
+  "Bodime": {
+    repo: "https://github.com/Kaushalya2004/Bodime",
+    category: "UI/UX Design · Mobile App",
+    badges: ["02 · Case Study", "UI/UX Design", "✓ Completed · UI/UX Concept"],
+    pill: "Mobile App · 7 Screens",
+    text: "A dedicated boarding house expense-splitting & tracking mobile app UI/UX case study. Solves shared student boarding bills with roommate grouping, live splitting, and instant balance settlement.",
+    chips: ["Figma", "Canva", "UI/UX Design", "Prototyping"],
+    impact: "Room setup, expense splitting and settle-up in one flow"
+  },
   "Mind Blaster": {
+    category: "Creative Coding · Interactive Game",
     repo: "https://github.com/Kaushalya2004/Mind_Blaster/tree/main/Mind_Blaster",
     image: "images/mind-blaster/Mind_Blaster.png",
-    badges: ["02 · Game Build", "Processing / Java", "✓ Build Live"],
+    badges: ["03 · Game Build", "Processing / Java", "✓ Build Live"],
     pill: "2D Grid Engine",
     text: "A grid-based bomb-avoidance game built in Processing, featuring custom audio generation, score tracking, pathing logic, and algorithmic board generation.",
     chips: ["Processing", "Java", "Game Logic", "Custom Audio"],
     impact: "Dynamic difficulty scaling, procedural board logic & interactive sound effects."
   },
   "Baymax": {
-    badges: ["03 · Prototype", "Hardware / IoT", "Hardware V1"],
+    category: "Hardware / IoT · Physical Computing",
+    badges: ["04 · Prototype", "Hardware / IoT", "Hardware V1"],
     pill: "Arduino Uno · 4 Sensors",
     text: "An autonomous fire-detection robot that uses flame and obstacle sensors to roam and detect fire.",
     chips: ["IoT / Sensors", "Arduino", "Robotics"],
@@ -535,6 +588,7 @@ function projectCard(p) {
 
   const body = el("div", "item-body");
   body.append(el("h3", "", p.title), el("p", "", info.text), chips, impact, actions);
+  if (info.category) body.prepend(el("small", "card-category", info.category));
   article.append(media, body);
   return article;
 }
